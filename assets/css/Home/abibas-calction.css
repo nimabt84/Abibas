@@ -1,0 +1,9 @@
+.abibas-product-1{
+    width: 75%;
+    margin: 100px auto;
+}
+.abibas-product-1 .card-abibas-card-1 .container .row .col .card-body{
+    display: flex;
+    flex-flow:column nowrap ;
+    justify-content: space-around;
+}

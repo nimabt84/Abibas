@@ -1,0 +1,33 @@
+.slider-national{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.slider-national .national .swiper-wrapper .swiper-slide .card {
+    position: relative;
+    border-radius: 16px;
+    transition: 900ms;
+}
+
+.slider-national .national .swiper-wrapper .swiper-slide .card img{
+    border-radius: 16px;
+}
+
+.slider-national .national .swiper-wrapper .swiper-slide .card .name-team{
+    position: absolute;
+    background-color: #fff;
+    padding: 8px 10px;
+    bottom: 20px;
+    left: 10px;
+    border-radius: 2px;
+}
+
+.slider-national .national .swiper-wrapper .swiper-slide .card .name-team span{
+    font-weight: bold; 
+    font-size: 20px;
+}
+
+.slider-national .national .swiper-wrapper .swiper-slide .card:hover{
+    transform: scale(1.005);
+    border: 1px solid rgb(99, 98, 98);
+}

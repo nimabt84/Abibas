@@ -1,0 +1,29 @@
+.black-niggas{
+    width: 85%;
+    height: fit-content;
+    margin: 100px auto;
+}
+
+.black-niggas .niggas-text{
+    margin-bottom: 20px;
+}
+
+.black-niggas .niggas-text h2{
+    color: white;
+    font-size: 32px;
+    font-weight: bolder;
+}
+
+.black-niggas .niggas-text span{
+    color: rgba(255, 255, 255, 0.527);
+}
+
+.black-niggas .niggas-slider .nigga .swiper-wrapper .swiper-slide .love-text{
+    position: absolute;
+    top: 0;
+    left: 150px;
+}
+
+.black-niggas .niggas-slider .nigga .swiper-wrapper .swiper-slide .love-text h2{
+    color: white;
+}

@@ -1,0 +1,9 @@
+.world-cup-2026{
+    width: 75%;
+    margin: 100px auto;
+}
+.world-cup-2026 .card-world-cup .container .row .col .card-body{
+    display: flex;
+    flex-flow:column nowrap ;
+    justify-content: space-around;
+}

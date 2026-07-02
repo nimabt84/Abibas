@@ -1,0 +1,41 @@
+.nigga-discription {
+  width: 80%;
+  margin: 0 auto 100px;
+}
+
+.nigga-discription h2 {
+  font-size: 43px;
+  font-weight: bolder;
+  color: white;
+}
+
+.nigga-discription p {
+  color: rgba(255, 255, 255, 0.459);
+  font-size: 24px;
+}
+
+.nav-page {
+  width: 20%;
+  height: fit-content;
+  position: relative;
+  left: 100px;
+  margin: 0 auto;
+  background-color: rgb(100, 100, 100);
+}
+
+.nav-page .pagination {
+    height: 100%;
+  margin: 0 auto;
+  background-color: rgb(100, 100, 100);
+  position: relative;
+}
+
+nav .pagination .page-item {
+  background-color: rgb(100, 100, 100);
+  display: flex;
+}
+
+nav .pagination .page-item .page-link {
+  background-color: rgb(100, 100, 100);
+  color: rgba(255, 255, 255, 0.459);
+}
